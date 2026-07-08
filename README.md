@@ -94,7 +94,7 @@ Because the synthetic generator's regimes are known, this project can **quantify
 git clone https://github.com/<your-username>/institutional-portfolio-risk-dashboard.git
 cd institutional-portfolio-risk-dashboard
 pip install -r requirements.txt
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 Then open the local URL Streamlit prints (usually `http://localhost:8501`).
@@ -140,8 +140,3 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-## ✍️ Suggested resume / LinkedIn bullet points
-
-- *Built an institutional-grade quantitative finance dashboard implementing Markowitz portfolio optimization, Monte Carlo simulation, risk contribution decomposition, and a Gaussian HMM for unsupervised market regime detection, validated at ~75% regime-recovery accuracy against simulated ground truth.*
-- *Designed a resilient data pipeline with automatic fallback from live market data (yfinance) to a custom regime-switching stochastic price generator, ensuring the application is fully demoable offline.*
-- *Implemented institutional-grade risk analytics (VaR, CVaR, Sharpe/Sortino ratios, rolling risk metrics, drawdown analysis) and deployed a dark-theme, multi-tab Streamlit application with Plotly visualizations, custom CSS, and a cached compute layer.*
